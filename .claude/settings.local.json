@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(node test-dst-add-subtract.js:*)",
+      "Bash(node test-dst-diff.js:*)",
+      "Bash(node test-dst-job-scheduling.js:*)",
+      "Bash(node test-dayjs-dst.js:*)",
+      "Bash(node test-dayjs-dst-issue.js:*)",
+      "Bash(node test-dayjs-workaround.js:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
